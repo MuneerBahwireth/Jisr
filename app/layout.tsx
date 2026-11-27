@@ -24,20 +24,23 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'جِسر | Jisr — استبدل شرط الخبرة بدرجة كفاءة عملية موثقة',
+  title: 'جِسر | من طموحك إلى فرصتك',
   description:
-    'منصة جِسر لتقييم الكفاءة العملية وإثبات المهارة عبر اختبارات متجددة ودفاع فوري عن الكود ودرجة Skill Score موثقة للشركات — هاكاثون شِراع 2026.',
+    'جِسر، مساحتك للانتقال من التعلّم إلى التجربة. اختبر مهاراتك، طوّر خبرتك، وتواصل مع فرصك القادمة.',
+  icons: {
+    icon: '/favicon.svg',
+  },
   openGraph: {
-    title: 'جِسر | Jisr — منصة إثبات الكفاءة العملية',
+    title: 'جِسر | من طموحك إلى فرصتك',
     description:
-      'استبدل شرط الخبرة السابقة بدرجة كفاءة عملية موثقة (Skill Score) — هاكاثون شِراع 2026.',
+      'جِسر، مساحتك للانتقال من التعلّم إلى التجربة. اختبر مهاراتك، طوّر خبرتك، وتواصل مع فرصك القادمة.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'جِسر | Jisr — منصة إثبات الكفاءة العملية',
+    title: 'جِسر | من طموحك إلى فرصتك',
     description:
-      'استبدل شرط الخبرة السابقة بدرجة كفاءة عملية موثقة (Skill Score).',
+      'جِسر، مساحتك للانتقال من التعلّم إلى التجربة. اختبر مهاراتك، طوّر خبرتك، وتواصل مع فرصك القادمة.',
   },
 };
 
@@ -50,11 +53,11 @@ export default function RootLayout({
     <html
       lang="ar"
       dir="rtl"
-      className={`dark ${ibmPlexArabic.variable} ${cairo.variable} ${jetbrainsMono.variable}`}
+      className={`${ibmPlexArabic.variable} ${cairo.variable} ${jetbrainsMono.variable}`}
     >
       <body
         suppressHydrationWarning
-        className="min-h-screen bg-[#0B1120] text-[#F8FAFC] font-sans antialiased selection:bg-[#38BDF8]/30 selection:text-[#F8FAFC]"
+        className="min-h-screen bg-[#f7f8fa] text-[#26332f] antialiased"
       >
         {children}
       </body>

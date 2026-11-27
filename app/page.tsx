@@ -1,5 +1,5 @@
-import JisrApp from '@/src/components/JisrApp';
+import { JisrPlatformApp } from '@/src/components/jisr/JisrPlatformApp';
 
 export default function HomePage() {
-  return <JisrApp />;
+  return <JisrPlatformApp />;
 }

@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "rm -rf .next-dev && next dev",
+    "build": "NODE_ENV=production next build && node scripts/copy-standalone-assets.js",
+    "start": "node server.js",
     "lint": "eslint .",
     "clean": "next clean"
   },
